@@ -1,0 +1,9 @@
+reacao,observavel,sqrt_s_GeV,valor,erro_mais,erro_menos,erro,unidade,referencia,flag_W,origem
+pipp,rho,8.98072,-0.103,0.0377408,0.0377408,0.0377408,adimensional,"APOKIN 76 YF 25, 94",False,PDG 2022
+pipp,rho,9.94262,-0.07,0.034141,0.034141,0.034141,adimensional,"APOKIN 76 YF 25, 94",False,PDG 2022
+pipp,rho,11.5004,-0.025,0.0156205,0.0156205,0.0156205,adimensional,"FAJARDO 80 PR D24, 46",False,PDG 2022
+pipp,rho,13.7315,-0.003,0.0201246,0.0201246,0.0201246,adimensional,"FAJARDO 80 PR D24, 46",False,PDG 2022
+pipp,rho,15.345,0.052,0.0139255,0.0139255,0.0139255,adimensional,"FAJARDO 80 PR D24, 46",False,PDG 2022
+pipp,rho,16.8042,0.058,0.0136724,0.0136724,0.0136724,adimensional,"FAJARDO 80 PR D24, 46",False,PDG 2022
+pipp,rho,18.1465,0.035,0.0175445,0.0175445,0.0175445,adimensional,"FAJARDO 80 PR D24, 46",False,PDG 2022
+pipp,rho,19.3961,0.053,0.0166487,0.0166487,0.0166487,adimensional,"FAJARDO 80 PR D24, 46",False,PDG 2022

@@ -1,0 +1,9 @@
+reacao,observavel,sqrt_s_GeV,valor,erro_mais,erro_menos,erro,unidade,referencia,flag_W,origem
+kmp,rho,5.23565,0,0.05,0.05,0.05,adimensional,"CARNEGIE 75 PL 59B, 308",False,PDG 2022
+kmp,rho,5.28911,0.027,0.0547741,0.0641888,0.0594815,adimensional,"DEBOER 76B NP B106, 125",False,PDG 2022
+kmp,rho,5.28911,0.056,0.0520617,0.0604601,0.0562609,adimensional,"DEBOER 76B NP B106, 125",False,PDG 2022
+kmp,rho,11.5102,0.171,0.0407956,0.0407956,0.0407956,adimensional,"FAJARDO 80 PR D24, 46",False,PDG 2022
+kmp,rho,15.3523,0.122,0.0284694,0.0284694,0.0284694,adimensional,"FAJARDO 80 PR D24, 46",False,PDG 2022
+kmp,rho,16.8109,0.123,0.0310471,0.0310471,0.0310471,adimensional,"FAJARDO 80 PR D24, 46",False,PDG 2022
+kmp,rho,18.1527,0.125,0.0287924,0.0287924,0.0287924,adimensional,"FAJARDO 80 PR D24, 46",False,PDG 2022
+kmp,rho,19.4019,0.161,0.0322055,0.0322055,0.0322055,adimensional,"FAJARDO 80 PR D24, 46",False,PDG 2022

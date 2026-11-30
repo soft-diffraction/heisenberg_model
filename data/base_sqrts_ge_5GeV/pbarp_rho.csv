@@ -1,0 +1,13 @@
+reacao,observavel,sqrt_s_GeV,valor,erro_mais,erro_menos,erro,unidade,referencia,flag_W,origem
+pbarp,rho,11.5382,0.01,0.0180278,0.0180278,0.0180278,adimensional,"FAJARDO 80 PR D24, 46",False,PDG 2022
+pbarp,rho,15.3732,0.012,0.0199249,0.0199249,0.0199249,adimensional,"FAJARDO 80 PR D24, 46",False,PDG 2022
+pbarp,rho,16.83,-0.001,0.0274591,0.0274591,0.0274591,adimensional,"FAJARDO 80 PR D24, 46",False,PDG 2022
+pbarp,rho,18.1703,0.067,0.0385861,0.0385861,0.0385861,adimensional,"FAJARDO 80 PR D24, 46",False,PDG 2022
+pbarp,rho,19.4184,0.029,0.0300905,0.0300905,0.0300905,adimensional,"FAJARDO 80 PR D24, 46",False,PDG 2022
+pbarp,rho,22.6315,-0.014,0.0568067,0.0568067,0.0568067,adimensional,"LINSSEN 87 NP A469, 726",False,PDG 2022
+pbarp,rho,24.3,0.048,0.0126466,0.0702776,0.0414621,adimensional,"BREEDON 89 PL 216B, 459",False,PDG 2022
+pbarp,rho,30.4,0.055,0.029,0.029,0.029,adimensional,"AMOS 85 NP B262, 689",False,PDG 2022
+pbarp,rho,52.6001,0.106,0.016273,0.016273,0.016273,adimensional,"AMOS 85 NP B262, 689",False,PDG 2022
+pbarp,rho,541.005,0.135,0.0149677,0.0149677,0.0149677,adimensional,"AUGIER 93 PL 316B, 448",False,PDG 2022
+pbarp,rho,1800.01,0.132,0.0562974,0.0562974,0.0562974,adimensional,"AVILA 02 PL 537B, 41",True,PDG 2022
+pbarp,rho,1800.01,0.14,0.069,0.069,0.069,adimensional,"AMOS 91B PRL 68, 2433",False,PDG 2022

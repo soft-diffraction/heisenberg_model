@@ -1,0 +1,6 @@
+canal,observavel,sqrt_s,valor,erro_mais,erro_menos,referencia,fonte,nota
+pp,sigma,13000,104.7,1.09,1.09,"ATLAS 23 EPJ C83, 441",https://arxiv.org/abs/2207.12246,"posterior ao PDG 2022; erro total (estat. 0,22 + exp. 1,06 + teór. 0,12 mb, Tabela 7)"
+pp,rho,13000,0.098,0.0106,0.0106,"ATLAS 23 EPJ C83, 441",https://arxiv.org/abs/2207.12246,"posterior ao PDG 2022; erro total (estat. 0,0043 + exp. 0,0073 + teór. 0,0064, Tabela 7)"
+pp,sigma,13000,110.3,3.5,3.5,"TOTEM 19 EPJ C79, 785",https://doi.org/10.1140/epjc/s10052-019-7223-4,"não está no PDG 2022; medida de beta* = 2,5 km, independente das de EPJ C79, 103"
+pp,rho,13000,0.09,0.01,0.01,"TOTEM 19 EPJ C79, 785",https://doi.org/10.1140/epjc/s10052-019-7223-4,"não está no PDG 2022; mesmos dados do valor 0,10 (os dois dependem do modelo), incluídos os dois a pedido do orientador (25/11)"
+pp,rho,13000,0.10,0.01,0.01,"TOTEM 19 EPJ C79, 785",https://doi.org/10.1140/epjc/s10052-019-7223-4,"não está no PDG 2022; mesmos dados do valor 0,09 (os dois dependem do modelo), incluídos os dois a pedido do orientador (25/11)"

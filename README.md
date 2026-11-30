@@ -53,6 +53,9 @@ Leva cerca de 2 minutos. Os scripts, na ordem em que rodam:
 | `gera_base_dados.py` | base de dados final, por reação e completa | `data/base_sqrts_ge_5GeV/` |
 | `tabela_parametros_universais.py` | Tabela 2 do artigo: PDG 2016 e os ajustes (A), (B) e (C) | `tabelas/parametros_universais.tex` |
 
+As figuras do artigo são geradas à parte, pelos scripts da pasta `figuras_artigo/` (que exigem LaTeX
+instalado); veja `figuras_artigo/LEIAME.md`.
+
 Os demais módulos (`graficos.py`, estilo das figuras; `ajuste_total.py`, ajuste simples B ln²(s/s₀) + Z de pp e p̄p e formatação dos números) são importados pelos scripts acima.
 
 ## Método do ajuste

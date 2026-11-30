@@ -1,0 +1,111 @@
+% Figura esquemática da colisão no modelo de Heisenberg (inspirada na Fig. 1 de Heisenberg 1952
+% e nas Figs. 1 e 3 de Dosch, Gauron e Nicolescu 2003). Compilar: pdflatex fig_colisao.tex
+\documentclass[border=2pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.17}
+\usetikzlibrary{patterns,arrows.meta,calc,decorations.pathreplacing}
+
+\definecolor{azul}{HTML}{2a78d6}
+\definecolor{laranja}{HTML}{eb6834}
+\definecolor{cinza}{HTML}{555555}
+
+\begin{document}
+\begin{tikzpicture}[font=\small, >=Stealth]
+
+% ===================== (a) vista longitudinal =====================
+\begin{scope}[shift={(0,0)}]
+  \node[anchor=west] at (-3.5,2.45) {(a) vista longitudinal (plano que contém o feixe)};
+  % trajetórias (eixos dos dois hádrons)
+  \draw[cinza, dashed, thin] (-3.4,0.45) -- (3.4,0.45);
+  \draw[cinza, dashed, thin] (-3.4,-0.45) -- (3.4,-0.45);
+  % hádron a, antes da colisão
+  \fill[azul!18] (-2.6,0.45) ellipse (0.13 and 1.25);
+  \draw[azul, thick] (-2.6,0.45) ellipse (0.13 and 1.25);
+  \draw[->, azul, very thick] (-2.35,0.45) -- (-1.55,0.45);
+  \node[azul, anchor=west] at (-2.4,1.55) {hádron $a$};
+  % hádron b, antes da colisão
+  \fill[laranja!18] (2.6,-0.45) ellipse (0.13 and 1.25);
+  \draw[laranja, thick] (2.6,-0.45) ellipse (0.13 and 1.25);
+  \draw[->, laranja, very thick] (2.35,-0.45) -- (1.55,-0.45);
+  \node[laranja] at (2.6,-2.0) {hádron $b$};
+  % momento da colisão
+  \fill[azul!18] (-0.05,0.45) ellipse (0.13 and 1.25);
+  \fill[laranja!18] (0.05,-0.45) ellipse (0.13 and 1.25);
+  \begin{scope}
+    \clip (-0.05,0.45) ellipse (0.13 and 1.25);
+    \fill[pattern=north east lines, pattern color=black] (0.05,-0.45) ellipse (0.13 and 1.25);
+  \end{scope}
+  \draw[azul, thick] (-0.05,0.45) ellipse (0.13 and 1.25);
+  \draw[laranja, thick] (0.05,-0.45) ellipse (0.13 and 1.25);
+  % parâmetro de impacto
+  \draw[<->, thick] (0.75,0.45) -- node[right] {$b$} (0.75,-0.45);
+  % espessura e diâmetro
+  \draw[decorate, decoration={brace, amplitude=3pt, mirror}] (-2.73,-0.88) -- (-2.47,-0.88)
+      node[midway, below=3pt] {$2R\sqrt{1-\beta^2}$};
+  \draw[|<->|, thin] (-3.2,-0.8) -- node[left] {$2R$} (-3.2,1.7);
+  % eixo do feixe
+  \draw[->, thin] (-0.9,-2.3) -- (0.1,-2.3) node[right] {$z$ (direção do feixe)};
+  \draw[->, thin] (-0.9,-2.3) -- (-0.9,-1.55) node[above] {$x_\perp$};
+\end{scope}
+
+% ===================== (b) vista transversal =====================
+\begin{scope}[shift={(6.2,0)}]
+  \node[anchor=west] at (-1.75,2.45) {(b) plano transversal};
+  % nuvens (caudas exponenciais)
+  \foreach \r in {1.0,1.15,...,1.81} {\fill[azul, opacity=0.06] (0,0) circle (\r);}
+  \foreach \r in {0.8,0.95,...,1.61} {\fill[laranja, opacity=0.06] (1.45,0) circle (\r);}
+  % núcleos
+  \fill[azul!22, opacity=0.9] (0,0) circle (0.95);
+  \fill[laranja!22, opacity=0.9] (1.45,0) circle (0.75);
+  \begin{scope}
+    \clip (0,0) circle (0.95);
+    \fill[pattern=north east lines, pattern color=black] (1.45,0) circle (0.75);
+  \end{scope}
+  \draw[azul, thick] (0,0) circle (0.95);
+  \draw[laranja, thick] (1.45,0) circle (0.75);
+  % sentidos de movimento: saindo (a) e entrando (b) no plano
+  \draw[azul, thick] (0,0) circle (0.09); \fill[azul] (0,0) circle (0.03);
+  \draw[laranja, thick] (1.45,0) circle (0.09);
+  \draw[laranja, thick] (1.45,0) ++(-0.065,-0.065) -- ++(0.13,0.13) ++(-0.13,0) -- ++(0.13,-0.13);
+  % raios e parâmetro de impacto
+  \draw[azul, thin] (0,0) -- node[left, pos=0.6] {$R_1$} (120:0.95);
+  \draw[laranja, thin] (1.45,0) -- node[right, pos=0.65] {$R_2$} ($(1.45,0)+(60:0.75)$);
+  \draw[<->, thick] (0,-1.15) -- node[below] {$b$} (1.45,-1.15);
+  \draw[densely dotted] (0,-0.12) -- (0,-1.25);
+  \draw[densely dotted] (1.45,-0.12) -- (1.45,-1.25);
+  \node[cinza, font=\footnotesize, align=center] at (0.8,-2.15) {$\odot$: hádron $a$ saindo do plano\\ $\otimes$: hádron $b$ entrando no plano};
+\end{scope}
+
+% ===================== (c) perfil ao longo da linha dos centros =====================
+\begin{scope}[shift={(9.55,-1.55)}]
+  \node[anchor=west] at (-0.15,4.0) {(c) perfil ao longo da linha dos centros};
+  \begin{axis}[
+      width=6.0cm, height=4.1cm, scale only axis=false,
+      axis lines=left, xmin=-2.6, xmax=4.2, ymin=0, ymax=1.42,
+      xtick=\empty, ytick=\empty, axis line style={-}, clip=false,
+      xlabel={$x$}, xlabel style={at={(1,0)}, anchor=west},
+      ylabel={$\gamma\sqrt{s}$}, ylabel style={rotate=-90, at={(0,1)}, anchor=south east},
+    ]
+    % parâmetros: R1=0,95, R2=0,75, b=1,45, massa da cauda 2,8 (unidades da figura), limiar 0,22
+    \pgfmathdeclarefunction{fa}{1}{\pgfmathparse{(abs(#1)<=0.95)*1 + (abs(#1)>0.95)*exp(-2.8*(abs(#1)-0.95))}}
+    \pgfmathdeclarefunction{fb}{1}{\pgfmathparse{(abs(#1-1.45)<=0.75)*1 + (abs(#1-1.45)>0.75)*exp(-2.8*(abs(#1-1.45)-0.75))}}
+    \addplot[draw=none, fill=gray!45, domain=-2.6:4.2, samples=400] {max(min(fa(x),fb(x)),0.22)} \closedcycle;
+    \fill[white] (axis cs:-2.6,0) rectangle (axis cs:4.2,0.22);
+    \addplot[azul, thick, domain=-2.6:4.2, samples=400] {fa(x)};
+    \addplot[laranja, thick, domain=-2.6:4.2, samples=400] {fb(x)};
+    \draw[cinza, dashed] (axis cs:-2.6,0.22) -- (axis cs:4.2,0.22) node[right] {$k_0$};
+    % 2R1, 2R2 e b
+    \draw[<->, thin] (axis cs:-0.95,1.08) -- node[above] {$2R_1$} (axis cs:0.95,1.08);
+    \draw[<->, thin] (axis cs:0.7,1.27) -- node[above] {$2R_2$} (axis cs:2.2,1.27);
+    \draw[densely dotted] (axis cs:0,0) -- (axis cs:0,1.0);
+    \draw[densely dotted] (axis cs:1.45,0) -- (axis cs:1.45,0.85);
+    \draw[<->, thick] (axis cs:0,-0.12) -- node[below] {$b$} (axis cs:1.45,-0.12);
+  \end{axis}
+\end{scope}
+
+\end{tikzpicture}
+\end{document}
